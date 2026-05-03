@@ -148,15 +148,14 @@ The project follows these steps:
 
 ### Training Set
 <p align="center">
-  <img src="images/training_set_result.png" alt="Training Set Result" width="700"/>
+  <img src="images/Figure_1.png" alt="Training Set Result" width="700"/>
 </p>
 
 ### Test Set
 <p align="center">
-  <img src="images/test_set_result.png" alt="Test Set Result" width="700"/>
+  <img src="images/Figure_2.png" alt="Test Set Result" width="700"/>
 </p>
 
-> Replace the image files above with your actual project screenshots.
 
 ---
 
