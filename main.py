@@ -21,3 +21,7 @@ from sklearn.linear_model import LinearRegression
 
 regressor = LinearRegression()
 regressor.fit(X_train, y_train)
+
+# Predicting Model On Test_Set
+
+y_prediction = regressor.predict(X_test)
